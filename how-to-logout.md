@@ -8,7 +8,6 @@ but it was missing one line, here is the complete method:
 >             editor.putString(FoursquareConstants.ACCESS_TOKEN, "");
 >             editor.putString(FoursquareConstants.USER_INFO, "");
 >             editor.commit();
-
 >         }
 >         catch(Exception ee)
 >         {
